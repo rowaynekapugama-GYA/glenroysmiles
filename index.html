@@ -182,9 +182,11 @@ header.scrolled{box-shadow:0 6px 24px rgba(20,33,63,.10)}
 
 /* Team */
 .team{background:var(--mist)}
-.team-grid{display:grid;gap:1.15rem;margin-top:2.3rem;grid-template-columns:1fr}
-@media(min-width:640px){.team-grid{grid-template-columns:repeat(2,1fr)}}
-@media(min-width:1000px){.team-grid{grid-template-columns:repeat(4,1fr)}}
+.team-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:1.15rem;margin-top:2.3rem}
+.team-grid .dentist{flex:0 0 100%}
+@media(min-width:640px){.team-grid .dentist{flex-basis:calc((100% - 1.15rem)/2)}}
+@media(min-width:1000px){.team-grid .dentist{flex-basis:calc((100% - 2.3rem)/3)}}
+@media(min-width:1180px){.team-grid .dentist{flex-basis:calc((100% - 4.6rem)/5)}}
 .dentist{background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow-sm);transition:transform .22s ease,box-shadow .22s ease;display:flex;flex-direction:column}
 .dentist:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
 .dentist .photo{aspect-ratio:4/4.4;overflow:hidden;background:linear-gradient(180deg,#EAF3FB,#F7FBFE)}
@@ -277,7 +279,7 @@ footer a{color:#C6D4E8}
     <img src="img/logo.png" alt="Glenroy Smiles Dental" width="383" height="65">
     <div class="nav-cta">
       <a class="btn btn-call" href="tel:0390084561"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span class="num">(03) 9008 4561</span></a>
-      <a class="btn btn-book" href="https://appointments.praktika.net.au/online-booking/step1?Apikey=5953062b-0e22-4601-803d-8837b55abade" target="_blank" rel="noopener">Book online</a>
+      <a class="btn btn-book" href="https://onlineappointment.carestack.au/?dn=asmiles&amp;ln=10002" target="_blank" rel="noopener">Book online</a>
     </div>
   </div>
 </header>
@@ -297,13 +299,13 @@ footer a{color:#C6D4E8}
         <span>Fluoride treatment</span>
       </div>
       <div class="hero-ctas rv" style="--d:.32s">
-        <a class="btn btn-book btn-lg" href="https://appointments.praktika.net.au/online-booking/step1?Apikey=5953062b-0e22-4601-803d-8837b55abade" target="_blank" rel="noopener">Book online now</a>
+        <a class="btn btn-book btn-lg" href="https://onlineappointment.carestack.au/?dn=asmiles&amp;ln=10002" target="_blank" rel="noopener">Book online now</a>
         <a class="btn btn-ghost" href="tel:0390084561"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call (03) 9008 4561</a>
       </div>
       <div class="hero-trust">
         <div class="trust-card rv" style="--d:.4s">
           <div class="trust-ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.26L21.5 9.3l-4.75 4.4L17.9 20 12 16.7 6.1 20l1.15-6.3L2.5 9.3l6.6-1.04L12 2z"/></svg></div>
-          <div><strong>4.9 <span class="stars">★★★★★</span></strong>359 Google reviews</div>
+          <div><strong>4.9 <span class="stars">★★★★★</span></strong>418 Google reviews</div>
         </div>
         <div class="trust-card rv" style="--d:.48s">
           <div class="trust-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></div>
@@ -353,13 +355,13 @@ footer a{color:#C6D4E8}
         <div class="tag">No Gap<span class="sm">* until 31 Aug</span></div>
         <h3>New Patient Package</h3>
         <p>Comprehensive check-up, scale &amp; clean, digital x-rays and fluoride treatment. No gap with any health fund — or just $185 without insurance.</p>
-        <a href="https://appointments.praktika.net.au/online-booking/step1?Apikey=5953062b-0e22-4601-803d-8837b55abade" target="_blank" rel="noopener">Book now</a>
+        <a href="https://onlineappointment.carestack.au/?dn=asmiles&amp;ln=10002" target="_blank" rel="noopener">Book now</a>
       </div>
       <div class="offer rv" style="--d:.1s">
         <div class="tag">$450</div>
         <h3>Zoom In-Chair Whitening</h3>
         <p>Brighten your smile in around one hour with the Zoom whitening system.</p>
-        <a href="https://appointments.praktika.net.au/online-booking/step1?Apikey=5953062b-0e22-4601-803d-8837b55abade" target="_blank" rel="noopener">Book now</a>
+        <a href="https://onlineappointment.carestack.au/?dn=asmiles&amp;ln=10002" target="_blank" rel="noopener">Book now</a>
       </div>
       <div class="offer rv" style="--d:.2s">
         <div class="tag">Free<span class="sm">*</span></div>
@@ -385,7 +387,7 @@ footer a{color:#C6D4E8}
     <div class="rating-card rv" style="--d:.1s">
       <div class="big">4.9</div>
       <div class="stars" aria-hidden="true">★★★★★</div>
-      <div class="count">359 Google reviews</div>
+      <div class="count">418 Google reviews</div>
       <div class="g">Rated by patients on Google</div>
     </div>
   </div>
@@ -448,6 +450,14 @@ footer a{color:#C6D4E8}
           <h3>Dr Nikhat H. Syeda</h3>
           <div class="role">General Dentist</div>
           <p>A strong focus on preventive, restorative and comprehensive dentistry for healthy, lasting smiles.</p>
+        </div>
+      </div>
+      <div class="dentist rv" style="--d:.4s">
+        <div class="photo"><img src="https://glenroysmilesdental.com.au/wp-content/uploads/2026/12/Untitled-Design-7.png" alt="Dr Khadija Halim-Halim" loading="lazy"></div>
+        <div class="info">
+          <h3>Dr Khadija Halim-Halim</h3>
+          <div class="role">General Dentist</div>
+          <p>14 years of experience across general and cosmetic dentistry, with further training in restorative care and clear aligners.</p>
         </div>
       </div>
     </div>
@@ -526,7 +536,7 @@ footer a{color:#C6D4E8}
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11l1.5-4.5A2 2 0 0 1 8.4 5h7.2a2 2 0 0 1 1.9 1.5L19 11M5 11h14M5 11a2 2 0 0 0-2 2v4h2m14-6a2 2 0 0 1 2 2v4h-2M5 17v2h2v-2m10 0v2h2v-2m-12 0h10"/></svg>Ample parking &amp; easy public transport access</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><a href="tel:0390084561">(03) 9008 4561</a></li>
         </ul>
-        <a class="btn btn-book btn-lg" href="https://appointments.praktika.net.au/online-booking/step1?Apikey=5953062b-0e22-4601-803d-8837b55abade" target="_blank" rel="noopener">Book your visit</a>
+        <a class="btn btn-book btn-lg" href="https://onlineappointment.carestack.au/?dn=asmiles&amp;ln=10002" target="_blank" rel="noopener">Book your visit</a>
       </div>
     </div>
   </div>
@@ -574,7 +584,7 @@ footer a{color:#C6D4E8}
     <h2 class="rv">Ready for a healthier smile?</h2>
     <p class="rv" style="--d:.08s">Book your no gap* new patient visit online in under a minute — offer ends 31 August — or call our friendly team today.</p>
     <div class="cta-row rv" style="--d:.16s">
-      <a class="btn btn-book btn-lg" href="https://appointments.praktika.net.au/online-booking/step1?Apikey=5953062b-0e22-4601-803d-8837b55abade" target="_blank" rel="noopener">Book online now</a>
+      <a class="btn btn-book btn-lg" href="https://onlineappointment.carestack.au/?dn=asmiles&amp;ln=10002" target="_blank" rel="noopener">Book online now</a>
       <a class="btn btn-call btn-lg" href="tel:0390084561"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>(03) 9008 4561</a>
     </div>
   </div>
@@ -588,7 +598,7 @@ footer a{color:#C6D4E8}
 <!-- Sticky mobile CTA -->
 <div class="sticky-cta">
   <a class="btn btn-call" href="tel:0390084561"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call now</a>
-  <a class="btn btn-book" href="https://appointments.praktika.net.au/online-booking/step1?Apikey=5953062b-0e22-4601-803d-8837b55abade" target="_blank" rel="noopener">Book online</a>
+  <a class="btn btn-book" href="https://onlineappointment.carestack.au/?dn=asmiles&amp;ln=10002" target="_blank" rel="noopener">Book online</a>
 </div>
 
 <script>
